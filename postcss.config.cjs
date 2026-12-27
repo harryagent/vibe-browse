@@ -1,0 +1,4 @@
+// Copyright (C) 2026 harryagent
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
+module.exports = { plugins: { tailwindcss: {}, autoprefixer: {} } };
